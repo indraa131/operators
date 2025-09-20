@@ -1,0 +1,45 @@
+#include<stdio.h>
+int main(){
+	int n,sum,first,last;
+	scanf("%d",&n);
+	first=n/100;
+	last=n%100;
+	sum=first+last;
+	printf("%d",sum);
+	return 0;
+}
+#include<stdio.h>
+int main(){
+	int n,middle;
+	printf("enter the three degit nber:");
+	scanf("%d",&n);
+	middle=(n/10)%10;
+	printf("%d",middle);
+	return 0;
+	
+}
+#include<stdio.h>
+int main(){
+	int num,cube;
+	scanf("%d",&num);
+	cube=num*num*num;
+	printf("%d",cube);
+    return 0;
+}
+#include<stdio.h>
+int main(){
+	int num,square;
+	scanf("%d",&num);
+	square=num*num;
+	printf("%d",square);
+    return 0;
+}
+#include<stdio.h>
+int main(){
+	int a,b,c,d,sum,avg;
+	scanf("%d%d%d%d",&a,&b,&c,&d);
+	sum=a+b+c+d;
+	avg=sum/4;
+	printf("%d",avg);
+    return 0;
+}
